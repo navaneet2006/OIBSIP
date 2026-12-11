@@ -1,0 +1,3 @@
+Price_Tier,Transactions,Units_Sold,Total_Revenue,Avg_Order_Value,Txn_Share_Pct,Rev_Share_Pct
+High-Ticket ($300-$500),396,1013,402900,1017.4242424242424,39.6,88.36
+Low/Mid-Tier ($25-$50),604,1501,53100,87.91390728476821,60.4,11.64
