@@ -1,0 +1,5 @@
+﻿Cluster,Segment Name,Customer Count,Customer Share (%),Mean Recency (Days),Mean Frequency (Orders),Mean Monetary (£),Total Revenue (£),Revenue Share (%)
+3,Champions,1030,23.74,16.29,11.25,6235.46,6422522.85,72.27
+1,Potential Loyalists,815,18.79,21.13,1.92,473.3,385741.73,4.34
+2,At-Risk Customers,1140,26.28,93.24,3.29,1487.75,1696039.69,19.08
+0,Hibernating Customers,1353,31.19,193.0,1.21,283.0,382904.62,4.31
