@@ -1,0 +1,14 @@
+column,dtype,total_rows,non_null_count,null_count,null_pct,unique_count,min_value,max_value,mean_value,median_value,std_value,sample_values,potential_issues
+Unnamed: 0,int64,891,891,0,0.0,891,0.0,890.0,445.0,445.0,257.3538,"0, 1, 2",Redundant exported index column
+survived,int64,891,891,0,0.0,2,0.0,1.0,0.3838,0.0,0.4866,"0, 1",No structural issues detected
+pclass,int64,891,891,0,0.0,3,1.0,3.0,2.3086,3.0,0.8361,"3, 1, 2",No structural issues detected
+sex,object,891,891,0,0.0,2,Male,female,,,,"Male, female","Inconsistent capitalization: ['Male', 'female']"
+age,float64,891,714,177,19.87,88,0.42,80.0,29.6991,28.0,14.5265,"22.0, 38.0, 26.0",177 missing (19.87%)
+sibsp,int64,891,891,0,0.0,7,0.0,8.0,0.523,0.0,1.1027,"1, 0, 3",No structural issues detected
+parch,int64,891,891,0,0.0,7,0.0,6.0,0.3816,0.0,0.8061,"0, 1, 2",No structural issues detected
+fare,object,891,846,45,5.05,322,0.0,512.3292,31.7561,14.4542,49.4807,"7.25, 71.2833, 7.925",45 missing (5.05%); 170 values have ' USD' suffix; stored as object; 14 zero-fare records
+adult_male,bool,891,891,0,0.0,2,False,True,,,,"True, False",No structural issues detected
+dreck,object,891,203,688,77.22,7,A,G,,,,"C, E, G",688 missing (77.22%); Misspelled header (should be 'deck')
+embark_town,object,891,889,2,0.22,3,Cherbourg,Southampton,,,,"Southampton, Cherbourg, Queenstown",2 missing (0.22%); Missing embarkation ports ('U' in passengerId)
+passengerId,object,891,891,0,0.0,891,T1-1912-C-P0001,T3-1912-S-P0353,,,,"T3-1912-S-P0001, T1-1912-C-P0001, T3-1912-S-P0002",No structural issues detected
+name,object,891,891,0,0.0,877,Aaron Allen,Zachary Zimmerman,,,,"Dustin Flores, Mary Tyler, Anna Mendoza",14 shared names across distinct passengerIds
